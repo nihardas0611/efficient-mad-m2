@@ -1,0 +1,39 @@
+llm_configs:
+  general_configs:
+    max_token_length: 24064
+    temperature: 1
+    top_p: 1
+  qwen2.5-7b:
+    model: "Qwen/Qwen2.5-7B-Instruct"
+    model_path: null
+  qwen2.5-math-7b:
+    model: "Qwen/Qwen2.5-Math-7B-Instruct"
+    model_path: null
+    max_token_length: 4096
+    temperature: 0.2
+  qwq-32b:
+    model: "Qwen/QWQ-32B-Instruct"
+    model_path: null
+  deepseek-math-7b:
+    model: "deepseek-ai/deepseek-math-7b-instruct"
+    model_path: null
+    max_token_length: 4096
+  # [EXT] Kaggle / small-GPU entries. max_token_length = context window (prompt + answer);
+  # max_tokens = answer length cap. A round-2 prompt holds 3 previous answers, so keep
+  # max_token_length >= 4 x max_tokens + ~500 or vLLM will skip over-long prompts.
+  qwen2.5-1.5b:
+    model: "Qwen/Qwen2.5-1.5B-Instruct"
+    model_path: null
+    max_token_length: 8192
+    max_tokens: 1536
+  qwen2.5-math-1.5b:
+    model: "Qwen/Qwen2.5-Math-1.5B-Instruct"
+    model_path: null
+    max_token_length: 4096
+    max_tokens: 896
+    temperature: 0.2
+  qwen2.5-7b-kaggle:   # needs both T4s: --parallel --gpu_id 0,1
+    model: "Qwen/Qwen2.5-7B-Instruct"
+    model_path: null
+    max_token_length: 8192
+    max_tokens: 1536

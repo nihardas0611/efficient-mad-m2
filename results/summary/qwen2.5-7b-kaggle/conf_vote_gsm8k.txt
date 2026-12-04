@@ -1,0 +1,11 @@
+method                                          plain vote  weighted vote  changed  fixed  broke
+mad_3agents_2rounds                             93.0± 0.0     93.0± 0.0        0      0      0
+mad_earlystop_3agents_2rounds                   89.0± 0.0     89.0± 0.0        0      0      0
+mad_hybrid_tau0.00882_3agents_2rounds           90.0± 0.0     90.0± 0.0        0      0      0
+mad_hybrid_tau0.0172_3agents_2rounds            90.0± 0.0     90.0± 0.0        0      0      0
+mad_hybrid_tau0.0172_earlystop_3agents_2rounds   90.0± 0.0     90.0± 0.0        1      0      0
+mad_hybrid_tau0.0295_3agents_2rounds            91.0± 0.0     90.0± 0.0        3      0      1
+mad_objective_3agents_2rounds                   89.0± 0.0     90.0± 0.0        1      1      0
+mad_subjective_3agents_2rounds                  92.0± 0.0     94.0± 0.0        4      2      0
+
+changed/fixed/broke = questions (summed over seeds) where the weighted vote picked a different answer / turned wrong->right / turned right->wrong.

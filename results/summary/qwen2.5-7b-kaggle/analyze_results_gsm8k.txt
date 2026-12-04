@@ -1,0 +1,9 @@
+method                                                 acc tokens/MAD  judge%  early% seeds
+mad_hybrid_tau0.0172_earlystop_3agents_2rounds  90.0 ±  0.0       0.73      42      35 1
+mad_objective_3agents_2rounds                  89.0 ±  0.0       0.74       -       - 1
+mad_earlystop_3agents_2rounds                  89.0 ±  0.0       0.77       -      35 1
+mad_hybrid_tau0.00882_3agents_2rounds          90.0 ±  0.0       0.87      25       - 1
+mad_hybrid_tau0.0172_3agents_2rounds           90.0 ±  0.0       0.99      50       - 1
+mad_3agents_2rounds                            93.0 ±  0.0       1.00       -       - 1
+mad_hybrid_tau0.0295_3agents_2rounds           91.0 ±  0.0       1.12      75       - 1
+mad_subjective_3agents_2rounds                 92.0 ±  0.0       1.23       -       - 1
